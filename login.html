@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SmartTour</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="nav-brand">
+                    <i data-lucide="map" class="text-primary"></i>
+                    <span>SmartTour</span>
+                </a>
+                <div class="nav-links">
+                    <a href="login.html" class="nav-link active" id="nav-login-link">
+                        <i data-lucide="log-in"></i> Login
+                    </a>
+                    <a href="signup.html" class="btn btn-primary btn-glow" id="nav-signup-link" style="padding: 0.5rem 1.2rem;">
+                        <i data-lucide="user-plus"></i> Join Free
+                    </a>
+                    <a href="dashboard.html" class="nav-link" id="nav-user-link" style="display:none;">
+                        <i data-lucide="user"></i> <span id="user-name"></span>
+                    </a>
+                    <button id="logout-btn" class="nav-link" style="display:none; background:none; border:none; cursor:pointer; font-family:inherit; font-size:inherit; color: var(--error);">
+                        <i data-lucide="log-out"></i> Logout
+                    </button>
+                    <button id="theme-toggle" class="btn-icon" aria-label="Toggle theme">
+                        <i data-lucide="sun"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="container py-4 animate-fade-in" style="display: flex; justify-content: center; align-items: center; min-height: 80vh;">
+                <div class="glass-card" style="max-width: 450px; width: 100%; padding: 3rem 2rem;">
+                    <h2 class="text-center mb-2 text-primary">Welcome Back</h2>
+                    <p class="text-center text-muted mb-2" style="font-size: 0.9rem;">Sign in to access your travel dashboard</p>
+
+                    <div id="error-message" style="display: none; background: rgba(239, 68, 68, 0.1); color: var(--error); padding: 0.75rem; border-radius: 8px; margin-bottom: 1rem; text-align: center; font-size: 0.9rem;"></div>
+
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <div style="position: relative;">
+                                <i data-lucide="mail" class="text-muted" style="position: absolute; top: 50%; left: 1rem; transform: translateY(-50%); width: 18px; height: 18px;"></i>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    class="form-input"
+                                    style="padding-left: 2.5rem;"
+                                    placeholder="example@email.com"
+                                    required
+                                />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Password</label>
+                            <div style="position: relative;">
+                                <i data-lucide="lock" class="text-muted" style="position: absolute; top: 50%; left: 1rem; transform: translateY(-50%); width: 18px; height: 18px;"></i>
+                                <input
+                                    type="password"
+                                    id="password"
+                                    name="password"
+                                    class="form-input"
+                                    style="padding-left: 2.5rem;"
+                                    placeholder="••••••••"
+                                    required
+                                />
+                            </div>
+                        </div>
+
+                        <button type="submit" id="login-btn" class="btn btn-primary btn-glow" style="width: 100%; margin-bottom: 1.5rem; padding: 0.8rem;">
+                            <span id="login-text">Sign In</span>
+                            <div id="login-spinner" class="spinner" style="display: none; width: 18px; height: 18px; border: 2px solid #ffffff; border-top-color: transparent; border-radius: 50%; animation: spin 1s linear infinite;"></div>
+                        </button>
+
+                        <p class="text-center text-muted" style="font-size: 0.9rem;">
+                            Don't have an account? <a href="signup.html" class="text-primary" style="font-weight: bold; margin-left: 5px;">Sign up</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer relative z-10">
+            <div class="container" style="padding: 2rem 1.5rem; border-top: 1px solid var(--border);">
+                <div class="grid-2 text-left" style="align-items: center;">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                            <i data-lucide="map" class="text-primary"></i>
+                            <h3 class="text-gradient" style="font-size: 1.5rem;">SmartTour AI</h3>
+                        </div>
+                        <p class="text-muted">Next-generation sustainable & personalized travel journeys across India.</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p class="text-muted">&copy; 2024 SmartTour Intelligence. All Rights Reserved.</p>
+                        <div style="display: flex; gap: 1rem; justify-content: flex-end; margin-top: 0.5rem;">
+                            <a href="#" class="text-muted hover:text-primary" style="font-size: 0.9rem;">Privacy Policy</a>
+                            <a href="#" class="text-muted hover:text-primary" style="font-size: 0.9rem;">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

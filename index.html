@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTour - Next-Gen Travel Intelligence</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-brand">
+                <i class="fa-solid fa-map" class="text-primary"></i>
+                <span>SmartTour</span>
+            </a>
+            <div class="nav-links">
+                <a href="login.html" class="nav-link" id="nav-login-link">
+                    <i class="fa-solid fa-right-to-bracket"></i> Login
+                </a>
+                <a href="signup.html" class="btn btn-primary btn-glow" id="nav-signup-link" style="padding: 0.5rem 1.2rem;">
+                    <i class="fa-solid fa-user-plus"></i> Join Free
+                </a>
+                <a href="dashboard.html" class="nav-link" id="nav-user-link" style="display:none;">
+                    <i class="fa-solid fa-user"></i> <span id="user-name"></span>
+                </a>
+                <button id="logout-btn" class="nav-link" style="display:none; background:none; border:none; cursor:pointer; font-family:inherit; font-size:inherit; color: var(--error);">
+                    <i class="fa-solid fa-right-from-bracket"></i> Logout
+                </button>
+                <a href="#" class="nav-link" id="theme-toggle"><i class="fa-regular fa-moon"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="home-wrapper">
+        <section class="hero advanced-hero">
+            <div class="container" style="position: relative; z-index: 10;">
+                <div class="fade-up-element">
+                    <div class="badge-pill mb-2">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>Next-Gen Travel Intelligence</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Redefine Your <br />
+                        <span class="text-gradient">Journey Beyond</span> Boundaries
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        AI-powered travel planning with smart route optimization
+                    </p>
+
+    <div class="hero-actions">
+                        <a href="#" onclick="startPlanning()" class="btn btn-primary">Start Planning</a>
+                        <a href="#features" onclick="scrollToFeatures()" class="btn btn-outline">Explore Features</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="floating-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <strong>Start Planning</strong>
+                    <span>Optimized Routes</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="container py-4">
+            <h2 id="features" class="section-title text-center">Why Choose SmartTour</h2>
+
+            <div class="grid-3">
+                <div class="glass-card text-center">
+                    <i class="fa-solid fa-globe"></i>
+                    <h3>AI Itinerary</h3>
+                    <p>Auto-generated travel plans</p>
+                </div>
+                <div class="glass-card text-center">
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+                    <h3>Cost Estimation</h3>
+                    <p>Budget prediction system</p>
+                </div>
+                <div class="glass-card text-center">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Safety</h3>
+                    <p>Real-time alerts and tracking</p>
+                </div>
+                <div class="glass-card text-center">
+                    <i class="fa-regular fa-compass"></i>
+                    <h3>Smart Routing</h3>
+                    <p>Shortest path optimization</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container py-4 mb-4">
+            <h2 class="section-title text-center">Popular Destinations</h2>
+
+            <div class="grid-3 destinations-grid">
+                <div class="destination-card" onclick="window.location.href='/login'">
+                    <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=2070&auto=format&fit=crop" alt="Jaipur Rajasthan" loading="lazy" />
+                    <div class="destination-card-content">
+                        <h3>Jaipur Rajasthan</h3>
+                        <p>5 Days • Luxury</p>
+                    </div>
+                </div>
+                
+                <div class="destination-card" onclick="window.location.href='/login'">
+                    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1974&auto=format&fit=crop" alt="Goa India" loading="lazy" />
+                    <div class="destination-card-content">
+                        <h3>Goa India</h3>
+                        <p>7 Days • Moderate</p>
+                    </div>
+                </div>
+
+                <div class="destination-card" onclick="window.location.href='/login'">
+                    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=2069&auto=format&fit=crop" alt="Kerala India" loading="lazy" />
+                    <div class="destination-card-content">
+                        <h3>Kerala India</h3>
+                        <p>4 Days • Budget</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <script defer src="script.js"></script>

@@ -1,0 +1,327 @@
+{
+  "Virupaksha Temple|Hampi|Karnataka": {
+    "lat": 15.3351651,
+    "lon": 76.4586825
+  },
+  "Vittala Temple|Hampi|Karnataka": null,
+  "Hampi Coracle Ride|Hampi|Karnataka": {
+    "lat": 15.3358,
+    "lon": 76.4610201
+  },
+  "Lotus Mahal|Hampi|Karnataka": null,
+  "Elephant Stables|Hampi|Karnataka": {
+    "lat": 15.3211086,
+    "lon": 76.4727814
+  },
+  "Matanga Hill|Hampi|Karnataka": {
+    "lat": 15.3313508,
+    "lon": 76.4683038
+  },
+  "Achyutaraya Temple|Hampi|Karnataka": {
+    "lat": 15.3319603,
+    "lon": 76.4700879
+  },
+  "Hazara Rama Temple|Hampi|Karnataka": null,
+  "Ugra Narasimha Statue|Hampi|Karnataka": null,
+  "Queen's Bath|Hampi|Karnataka": null,
+  "Amer Fort|Jaipur|Rajasthan": {
+    "lat": 26.9863104,
+    "lon": 75.8506607
+  },
+  "Hawa Mahal|Jaipur|Rajasthan": {
+    "lat": 26.923932,
+    "lon": 75.8268652
+  },
+  "City Palace|Jaipur|Rajasthan": {
+    "lat": 26.9262096,
+    "lon": 75.8238346
+  },
+  "Jantar Mantar|Jaipur|Rajasthan": {
+    "lat": 26.9247389,
+    "lon": 75.8244663
+  },
+  "Nahargarh Fort|Jaipur|Rajasthan": {
+    "lat": 26.9400336,
+    "lon": 75.8165299
+  },
+  "Jaigarh Fort|Jaipur|Rajasthan": {
+    "lat": 26.9830235,
+    "lon": 75.8471945
+  },
+  "Jal Mahal|Jaipur|Rajasthan": {
+    "lat": 26.9534672,
+    "lon": 75.8461309
+  },
+  "Albert Hall Museum|Jaipur|Rajasthan": {
+    "lat": 26.9116927,
+    "lon": 75.8195024
+  },
+  "Birla Mandir|Jaipur|Rajasthan": {
+    "lat": 26.8921583,
+    "lon": 75.8154896
+  },
+  "Galtaji Temple|Jaipur|Rajasthan": {
+    "lat": 26.917056,
+    "lon": 75.8582201
+  },
+  "Basilica of Bom Jesus|Goa|Goa": {
+    "lat": 15.5006961,
+    "lon": 73.9117039
+  },
+  "Aguada Fort|Goa|Goa": {
+    "lat": 15.4923285,
+    "lon": 73.7732044
+  },
+  "Baga Beach|Goa|Goa": {
+    "lat": 15.5573721,
+    "lon": 73.75098
+  },
+  "Dudhsagar Falls|Goa|Goa": {
+    "lat": 15.3156176,
+    "lon": 74.3142493
+  },
+  "Anjuna Flea Market|Goa|Goa": {
+    "lat": 15.5763909,
+    "lon": 73.7439766
+  },
+  "Shanta Durga Temple|Goa|Goa": {
+    "lat": 15.4303011,
+    "lon": 73.9722574
+  },
+  "Chapora Fort|Goa|Goa": {
+    "lat": 15.6059531,
+    "lon": 73.7352845
+  },
+  "Palolem Beach|Goa|Goa": {
+    "lat": 15.0093077,
+    "lon": 74.024229
+  },
+  "Se Cathedral|Goa|Goa": {
+    "lat": 15.5037349,
+    "lon": 73.9121938
+  },
+  "Mollem National Park|Goa|Goa": {
+    "lat": 15.3390192,
+    "lon": 74.283161
+  },
+  "Gateway of India|Mumbai|Maharashtra": {
+    "lat": 18.9219661,
+    "lon": 72.8345657
+  },
+  "Marine Drive|Mumbai|Maharashtra": {
+    "lat": 18.9398948,
+    "lon": 72.824028
+  },
+  "Elephanta Caves|Mumbai|Maharashtra": null,
+  "Chhatrapati Shivaji Terminus|Mumbai|Maharashtra": {
+    "lat": 18.939856,
+    "lon": 72.8355191
+  },
+  "Siddhivinayak Temple|Mumbai|Maharashtra": {
+    "lat": 19.0169869,
+    "lon": 72.8302725
+  },
+  "Colaba Causeway|Mumbai|Maharashtra": {
+    "lat": 18.9176506,
+    "lon": 72.8277167
+  },
+  "Haji Ali Dargah|Mumbai|Maharashtra": {
+    "lat": 18.9828229,
+    "lon": 72.8089926
+  },
+  "Sanjay Gandhi National Park|Mumbai|Maharashtra": {
+    "lat": 19.2093238,
+    "lon": 72.9163268
+  },
+  "Kanheri Caves|Mumbai|Maharashtra": {
+    "lat": 19.2249463,
+    "lon": 72.8832569
+  },
+  "Bandra-Worli Sea Link|Mumbai|Maharashtra": {
+    "lat": 19.0316246,
+    "lon": 72.8159714
+  },
+  "Ujjayanta Palace|Agartala|Tripura": {
+    "lat": 23.8369868,
+    "lon": 91.2827507
+  },
+  "Red Fort|Delhi|Delhi": {
+    "lat": 28.656081,
+    "lon": 77.2407959
+  },
+  "Qutub Minar|Delhi|Delhi": {
+    "lat": 28.524413,
+    "lon": 77.1854501
+  },
+  "India Gate|Delhi|Delhi": {
+    "lat": 28.6129332,
+    "lon": 77.2294928
+  },
+  "Lotus Temple|Delhi|Delhi": {
+    "lat": 28.5533586,
+    "lon": 77.2586006
+  },
+  "Humayun's Tomb|Delhi|Delhi": {
+    "lat": 28.5932856,
+    "lon": 77.2506468
+  },
+  "Akshardham Temple|Delhi|Delhi": {
+    "lat": 28.6125167,
+    "lon": 77.2773184
+  },
+  "Jantar Mantar|Delhi|Delhi": {
+    "lat": 28.6271791,
+    "lon": 77.2166166
+  },
+  "National Museum|Delhi|Delhi": {
+    "lat": 28.6119151,
+    "lon": 77.2196391
+  },
+  "National Zoological Park|Delhi|Delhi": {
+    "lat": 28.6026948,
+    "lon": 77.247176
+  },
+  "Waste to Wonder Park|Delhi|Delhi": null,
+  "Wonderla Bangalore|Bangalore|Karnataka": null,
+  "Commercial Street|Bangalore|Karnataka": {
+    "lat": 12.9822157,
+    "lon": 77.6082513
+  },
+  "Vidhana Soudha|Bangalore|Karnataka": {
+    "lat": 12.9797454,
+    "lon": 77.5906167
+  },
+  "Lalbagh Botanical Garden|Bangalore|Karnataka": null,
+  "Bangalore Palace|Bangalore|Karnataka": {
+    "lat": 12.9985954,
+    "lon": 77.5920086
+  },
+  "Cubbon Park|Bangalore|Karnataka": {
+    "lat": 12.9742535,
+    "lon": 77.5921906
+  },
+  "Bannerghatta National Park|Bangalore|Karnataka": {
+    "lat": 12.532906,
+    "lon": 77.5461907
+  },
+  "ISKCON Temple Bangalore|Bangalore|Karnataka": {
+    "lat": 13.011855,
+    "lon": 77.5514407
+  },
+  "Visvesvaraya Museum|Bangalore|Karnataka": {
+    "lat": 12.9752028,
+    "lon": 77.5964268
+  },
+  "Bull Temple|Bangalore|Karnataka": {
+    "lat": 12.9417567,
+    "lon": 77.5687277
+  },
+  "Charminar|Hyderabad|Telangana": {
+    "lat": 17.3616024,
+    "lon": 78.4746421
+  },
+  "Golconda Fort|Hyderabad|Telangana": {
+    "lat": 17.3833665,
+    "lon": 78.4010991
+  },
+  "Salar Jung Museum|Hyderabad|Telangana": {
+    "lat": 17.371392,
+    "lon": 78.4801498
+  },
+  "Ramoji Film City|Hyderabad|Telangana": {
+    "lat": 17.2521371,
+    "lon": 78.6798167
+  },
+  "Hussain Sagar Lake|Hyderabad|Telangana": {
+    "lat": 17.4229113,
+    "lon": 78.475421
+  },
+  "Birla Mandir|Hyderabad|Telangana": {
+    "lat": 17.4056977,
+    "lon": 78.4692594
+  },
+  "Chowmahalla Palace|Hyderabad|Telangana": {
+    "lat": 17.3575817,
+    "lon": 78.4717055
+  },
+  "Qutb Shahi Tombs|Hyderabad|Telangana": {
+    "lat": 17.3973713,
+    "lon": 78.4001622
+  },
+  "Nehru Zoological Park|Hyderabad|Telangana": {
+    "lat": 17.3514419,
+    "lon": 78.4455598
+  },
+  "Snow World|Hyderabad|Telangana": {
+    "lat": 17.4143801,
+    "lon": 78.4808321
+  },
+  "Marina Beach|Chennai|Tamil Nadu": {
+    "lat": 13.0532752,
+    "lon": 80.2833106
+  },
+  "Kapaleeshwarar Temple|Chennai|Tamil Nadu": {
+    "lat": 13.0334291,
+    "lon": 80.2686576
+  },
+  "Fort St. George|Chennai|Tamil Nadu": {
+    "lat": 13.0798617,
+    "lon": 80.2846692
+  },
+  "Government Museum Chennai|Chennai|Tamil Nadu": {
+    "lat": 13.0712808,
+    "lon": 80.2570433
+  },
+  "San Thome Basilica|Chennai|Tamil Nadu": null,
+  "Arignar Anna Zoological Park (Vandalur Zoo)|Chennai|Tamil Nadu": null,
+  "Guindy National Park|Chennai|Tamil Nadu": {
+    "lat": 13.000005,
+    "lon": 80.2280448
+  },
+  "Elliot's Beach (Besant Nagar)|Chennai|Tamil Nadu": {
+    "lat": 12.997273,
+    "lon": 80.2709095
+  },
+  "MGR Memorial|Chennai|Tamil Nadu": {
+    "lat": 13.0642744,
+    "lon": 80.2853155
+  },
+  "DakshinaChitra|Chennai|Tamil Nadu": null,
+  "The Ridge|Shimla|Himachal Pradesh": {
+    "lat": 31.1047906,
+    "lon": 77.1752833
+  },
+  "Mall Road Shimla|Shimla|Himachal Pradesh": {
+    "lat": 31.1044145,
+    "lon": 77.1736775
+  },
+  "Jakhoo Temple|Shimla|Himachal Pradesh": {
+    "lat": 31.1011207,
+    "lon": 77.1839799
+  },
+  "Christ Church Shimla|Shimla|Himachal Pradesh": {
+    "lat": 31.1043094,
+    "lon": 77.1760156
+  },
+  "Kufri|Shimla|Himachal Pradesh": {
+    "lat": 31.1006627,
+    "lon": 77.2633837
+  },
+  "Viceregal Lodge|Shimla|Himachal Pradesh": {
+    "lat": 31.1037491,
+    "lon": 77.1417455
+  },
+  "Summer Hill|Shimla|Himachal Pradesh": {
+    "lat": 31.1084158,
+    "lon": 77.1390403
+  },
+  "Tara Devi Temple|Shimla|Himachal Pradesh": null,
+  "Chadwick Falls|Shimla|Himachal Pradesh": {
+    "lat": 31.1189512,
+    "lon": 77.1386404
+  },
+  "Annandale|Shimla|Himachal Pradesh": {
+    "lat": 31.1063724,
+    "lon": 77.1632484
+  }
+}

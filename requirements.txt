@@ -1,0 +1,10 @@
+flask
+flask-cors
+pymongo
+pandas
+numpy
+scikit-learn
+geopy
+requests
+python-dotenv
+hashlib

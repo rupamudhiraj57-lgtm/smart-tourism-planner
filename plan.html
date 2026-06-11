@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Trip - SmartTour</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="nav-brand">
+                    <i data-lucide="map" class="text-primary"></i>
+                    <span>SmartTour</span>
+                </a>
+                <div class="nav-links">
+                    <a href="login.html" class="nav-link" id="nav-login-link">
+                        <i data-lucide="log-in"></i> Login
+                    </a>
+                    <a href="signup.html" class="btn btn-primary btn-glow" id="nav-signup-link" style="padding: 0.5rem 1.2rem;">
+                        <i data-lucide="user-plus"></i> Join Free
+                    </a>
+                    <a href="dashboard.html" class="nav-link" id="nav-user-link" style="display:none;">
+                        <i data-lucide="user"></i> <span id="user-name"></span>
+                    </a>
+                    <button id="logout-btn" class="nav-link" style="display:none; background:none; border:none; cursor:pointer; font-family:inherit; font-size:inherit; color: var(--error);">
+                        <i data-lucide="log-out"></i> Logout
+                    </button>
+                    <button id="theme-toggle" class="btn-icon" aria-label="Toggle theme">
+                        <i data-lucide="sun"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="container py-4 relative z-10">
+                <div class="text-center mb-4">
+                    <div class="badge-pill" style="margin: 0 auto 1rem;">
+                        <i data-lucide="compass" class="text-primary"></i>
+                        AI Trip Planner
+                    </div>
+                    <h1 class="section-title text-gradient">Plan Your Journey</h1>
+                    <p class="text-muted">Tell us where and when — our AI handles the rest.</p>
+                </div>
+
+                <div class="glass-card" style="max-width: 640px; margin: 0 auto; padding: 2.5rem;">
+                    <form id="trip-form">
+                        <!-- Destination -->
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i data-lucide="map-pin" style="display: inline; margin-right: 0.4rem;"></i>
+                                Destination City
+                            </label>
+                            <input type="text" id="destination" name="destination" class="form-input"
+                                placeholder="e.g. Hyderabad, Delhi, Goa, Jaipur" required />
+                        </div>
+
+                        <!-- Starting Location -->
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i data-lucide="home" style="display: inline; margin-right: 0.4rem;"></i>
+                                Starting Location
+                                <span style="font-size: 0.78rem; color: var(--text-muted); font-weight: 400; margin-left: 0.4rem;">
+                             
+                                </span>
+                            </label>
+                            <input type="text" id="startingLocation" name="startingLocation" class="form-input"
+                                placeholder="e.g. Secunderabad, HITEC City, Pune" />
+                        </div>
+
+                        <!-- Days + Travelers -->
+                        <div class="grid-2" style="gap: 1rem;">
+                            <div class="form-group">
+                                <label class="form-label">
+                                    <i data-lucide="calendar" style="display: inline; margin-right: 0.4rem;"></i>
+                                    Number of Days
+                                </label>
+                                <input type="number" id="days" name="days" class="form-input"
+                                    placeholder="e.g. 3" min="1" max="30" required />
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">
+                                    <i data-lucide="users" style="display: inline; margin-right: 0.4rem;"></i>
+                                    Number of Travelers
+                                </label>
+                                <input type="number" id="travelers" name="travelers" class="form-input"
+                                    placeholder="e.g. 2" min="1" max="20" value="1" required />
+                            </div>
+                        </div>
+
+                        <!-- Budget -->
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i data-lucide="wallet" style="display: inline; margin-right: 0.4rem;"></i>
+                                Total Budget (for all travelers)
+                            </label>
+                            <select id="budget" name="budget" class="form-select" required>
+                                <option value="5000"> Budget (Under ₹5,000)</option>
+                                <option value="15000" selected> Economical (₹5,000 - ₹15,000)</option>
+                                <option value="35000"> Standard (₹15,000 - ₹35,000)</option>
+                                <option value="100000"> Premium (₹35,000+)</option>
+                            </select>
+                        </div>
+
+                        <!-- Trip Type -->
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i data-lucide="compass" style="display: inline; margin-right: 0.4rem;"></i>
+                                Trip Type
+                            </label>
+                            <select id="tripType" name="tripType" class="form-select" required>
+                                <option value="mixed" selected> Mixed (All types)</option>
+                                <option value="cultural"> Cultural</option>
+                                <option value="religious"> Religious</option>
+                                <option value="adventure"> Adventure</option>
+                                <option value="nature"> Nature</option>
+                                <option value="leisure"> Leisure</option>
+                                <option value="historical"> Historical</option>
+                            </select>
+                        </div>
+
+                        <!-- Travel Month -->
+                        <div class="form-group">
+                            <label class="form-label">
+                                 Travel Month
+                                <span id="season-display" style="margin-left: 0.75rem; font-size: 0.82rem; color: var(--secondary); font-weight: 400;">
+                                     Season: winter
+                                </span>
+                            </label>
+                            <select id="month" name="month" class="form-select" required>
+                                <option value="1">January</option>
+                                <option value="2">February</option>
+                                <option value="3">March</option>
+                                <option value="4">April</option>
+                                <option value="5">May</option>
+                                <option value="6">June</option>
+                                <option value="7">July</option>
+                                <option value="8">August</option>
+                                <option value="9">September</option>
+                                <option value="10">October</option>
+                                <option value="11">November</option>
+                                <option value="12" selected>December</option>
+                            </select>
+                        </div>
+
+                        <!-- Own Transport -->
+                        <div class="form-group">
+                            <label style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; border-radius: var(--radius); border: 1px solid var(--border); background: transparent; cursor: pointer; transition: all 0.2s ease;">
+                                <input type="checkbox" id="hasOwnTransport" name="hasOwnTransport" style="width: 18px; height: 18px; accent-color: var(--primary); flex-shrink: 0;" />
+                                <i data-lucide="car" class="text-primary" style="flex-shrink: 0;"></i>
+                                <div>
+                                    <div style="font-weight: 500;">I have my own vehicle</div>
+                                    <div class="text-muted" style="font-size: 0.82rem;">
+                                        Get accurate fuel cost + CO₂ footprint calculation
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- Vehicle Type — only when own transport -->
+                        <div class="form-group" id="vehicle-group" style="display: none;">
+                            <label class="form-label">
+                                <i data-lucide="fuel" style="display: inline; margin-right: 0.4rem;"></i>
+                                Vehicle Fuel Type
+                            </label>
+                            <select id="vehicleType" name="vehicleType" class="form-select">
+                                <option value="petrol" selected> Petrol (₹103/L · 15km/L)</option>
+                                <option value="diesel"> Diesel (₹90/L · 18km/L)</option>
+                                <option value="cng"> CNG (₹75/kg · 20km/kg)</option>
+                            </select>
+                        </div>
+
+                        <!-- Error -->
+                        <div id="error-message" style="display: none; background: rgba(239,68,68,0.1); color: var(--error); padding: 0.75rem 1rem; border-radius: var(--radius); margin-bottom: 1rem; font-size: 0.9rem;"></div>
+
+                        
+                        <!-- Submit Button -->
+                        <button type="submit" id="submit-btn" class="btn btn-primary btn-glow" style="width: 100%; margin-top: 1.5rem; padding: 0.85rem; font-size: 1.1rem; border: none; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 0.5rem; border-radius: var(--radius);">
+                            <i data-lucide="sparkles"></i>
+                            <span>Generate AI Itinerary</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer relative z-10">
+            <div class="container" style="padding: 2rem 1.5rem; border-top: 1px solid var(--border);">
+                <div class="grid-2 text-left" style="align-items: center;">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                            <i data-lucide="map" class="text-primary"></i>
+                            <h3 class="text-gradient" style="font-size: 1.5rem;">SmartTour AI</h3>
+                        </div>
+                        <p class="text-muted">Next-generation sustainable & personalized travel journeys across India.</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p class="text-muted">&copy; 2024 SmartTour Intelligence. All Rights Reserved.</p>
+                        <div style="display: flex; gap: 1rem; justify-content: flex-end; margin-top: 0.5rem;">
+                            <a href="#" class="text-muted hover:text-primary" style="font-size: 0.9rem;">Privacy Policy</a>
+                            <a href="#" class="text-muted hover:text-primary" style="font-size: 0.9rem;">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="plan.js"></script>
+</body>
+</html>
